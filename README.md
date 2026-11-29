@@ -169,6 +169,19 @@ so most of my projects rebuild things like memory allocators, virtual machines a
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=ff4d5a&height=2&section=header" width="100%" />
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=60&text=GitHub+at+a+glance&fontSize=28&fontColor=ff4d5a&animation=fadeIn&fontAlignY=60" width="100%" alt="GitHub at a glance" />
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Darsh-sudo-cloud&show_icons=true&theme=radical&hide_border=true" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Darsh-sudo-cloud&layout=compact&theme=radical&hide_border=true&langs_count=6" alt="Top languages" />
+</p>
+
+<p align="center">
+  The interesting builds are pinned above. Feel free to explore the code.
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=ff4d5a&height=2&section=header" width="100%" />
+
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=60&text=Let's+connect&fontSize=28&fontColor=ff4d5a&animation=fadeIn&fontAlignY=60" width="100%" alt="Let's connect" />
 
 <p align="center">
@@ -180,4 +193,10 @@ so most of my projects rebuild things like memory allocators, virtual machines a
   Open to feedback on any of these projects, and to working on small builds with people who like the same problems.
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=ff4d5a&height=2&section=header" width="100%" />
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3500&pause=1500&color=E5484D&center=true&vCenter=true&width=650&lines=Thanks+for+stopping+by;Keep+building;See+you+in+the+next+commit" alt="Typing outro" />
+  </a>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=ff4d5a&height=200&section=footer" width="100%" />
