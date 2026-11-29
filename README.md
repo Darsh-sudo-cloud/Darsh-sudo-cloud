@@ -73,13 +73,11 @@ so most of my projects rebuild things like memory allocators, virtual machines a
 <p align="center">
   <img src="https://img.shields.io/badge/Python-practicing-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-deepening-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Java-learning-E5484D?style=for-the-badge&logo=openjdk&logoColor=white" />
   <img src="https://img.shields.io/badge/Linux-learning-181717?style=for-the-badge&logo=linux&logoColor=white" />
 </p>
 
 <p align="center">
   JavaScript: going deeper into the DOM, async code, and modules<br>
-  Java: object-oriented design and unit tests<br>
   Linux: the command line, file permissions, and basic shell scripting
 </p>
 
@@ -89,72 +87,85 @@ so most of my projects rebuild things like memory allocators, virtual machines a
 
 <table align="center">
   <tr>
-    <td width="50%" valign="top">
+    <th>Logo</th>
+    <th>Project</th>
+    <th>Built with</th>
+    <th>Demo</th>
+  </tr>
+  <tr>
+    <td align="center" width="110"><img src="images/logo-cranberryjoy.png" width="80" alt="Cranberryjoy logo"></td>
+    <td valign="top" width="360">
       <h3><a href="https://github.com/Darsh-sudo-cloud/Cranberryjoy">Cranberryjoy</a></h3>
-      <p>A gradient studio for designing, testing, and exporting colour. Shape linear, radial, and conic gradients, check text contrast, and export CSS, Tailwind, or SVG.</p>
+      A gradient studio for designing, testing, and exporting colour. Shape linear, radial, and conic gradients, check text contrast, and export CSS, Tailwind, or SVG.
+    </td>
+    <td valign="top">
       <img src="https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white" />
       <img src="https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white" />
       <img src="https://img.shields.io/badge/JS-F7DF1E?logo=javascript&logoColor=black" />
-      <br><br>
-      <a href="https://darsh-sudo-cloud.github.io/Cranberryjoy/"><img src="https://img.shields.io/badge/Live_demo-E5484D?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
     </td>
-    <td width="50%" valign="top">
+    <td align="center"><a href="https://darsh-sudo-cloud.github.io/Cranberryjoy/"><img src="https://img.shields.io/badge/Live_demo-E5484D?style=for-the-badge&logo=githubpages&logoColor=white" /></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="110"><img src="images/logo-thermalens.png" width="80" alt="ThermaLens logo"></td>
+    <td valign="top" width="360">
       <h3><a href="https://github.com/Darsh-sudo-cloud/Thermalens">ThermaLens</a></h3>
-      <p>A temperature sensor dashboard that flags odd readings, predicts when it will get hot, and streams live in the browser.</p>
+      A temperature sensor dashboard that flags odd readings, predicts when it will get hot, and streams live in the browser.
+    </td>
+    <td valign="top">
       <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" />
       <img src="https://img.shields.io/badge/JS-F7DF1E?logo=javascript&logoColor=black" />
       <img src="https://img.shields.io/badge/Arduino-00979D?logo=arduino&logoColor=white" />
-      <br><br>
-      <a href="https://darsh-sudo-cloud.github.io/Thermalens/"><img src="https://img.shields.io/badge/Live_demo-E5484D?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
     </td>
+    <td align="center"><a href="https://darsh-sudo-cloud.github.io/Thermalens/"><img src="https://img.shields.io/badge/Live_demo-E5484D?style=for-the-badge&logo=githubpages&logoColor=white" /></a></td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td align="center" width="110"><img src="images/logo-cipher-forge.png" width="80" alt="Cipher Forge logo"></td>
+    <td valign="top" width="360">
       <h3><a href="https://github.com/Darsh-sudo-cloud/Cipher-forge">Cipher Forge</a></h3>
-      <p>A password checker that attacks your passphrase the way a real attacker would, then tells you how it went.</p>
+      A password checker that attacks your passphrase the way a real attacker would, then tells you how it went.
+    </td>
+    <td valign="top">
       <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" />
       <img src="https://img.shields.io/badge/JS-F7DF1E?logo=javascript&logoColor=black" />
       <img src="https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black" />
-      <br><br>
-      <a href="https://darsh-sudo-cloud.github.io/Cipher-forge/"><img src="https://img.shields.io/badge/Live_demo-E5484D?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
     </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Darsh-sudo-cloud/Stack-rewind">Stack-rewind</a></h3>
-      <p>A bytecode VM with a time-travel debugger. Step forward and backward through a program's history.</p>
-      <img src="https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black" />
-      <img src="https://img.shields.io/badge/JS-F7DF1E?logo=javascript&logoColor=black" />
-      <br><br>
-      <a href="https://darsh-sudo-cloud.github.io/Stack-rewind/"><img src="https://img.shields.io/badge/Live_demo-E5484D?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
-    </td>
+    <td align="center"><a href="https://darsh-sudo-cloud.github.io/Cipher-forge/"><img src="https://img.shields.io/badge/Live_demo-E5484D?style=for-the-badge&logo=githubpages&logoColor=white" /></a></td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Darsh-sudo-cloud/mymalloc">mymalloc</a></h3>
-      <p>A memory allocator with splitting, coalescing, and a stress test.</p>
+    <td align="center" width="110"><img src="images/logo-stack-rewind.png" width="80" alt="Stack-rewind logo"></td>
+    <td valign="top" width="360">
+      <h3><a href="https://github.com/Darsh-sudo-cloud/Stack-rewind">Stack-rewind</a></h3>
+      A bytecode VM with a time-travel debugger. Step forward and backward through a program's history.
+    </td>
+    <td valign="top">
       <img src="https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black" />
-      <br><br>
-      <a href="https://darsh-sudo-cloud.github.io/mymalloc/"><img src="https://img.shields.io/badge/Live_demo-E5484D?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Darsh-sudo-cloud/Bit-sketch">Bit-sketch</a></h3>
-      <p>A pixel art editor that shows the bytes behind each drawing and a SHA-256 fingerprint of the canvas.</p>
       <img src="https://img.shields.io/badge/JS-F7DF1E?logo=javascript&logoColor=black" />
-      <br><br>
-      <a href="https://darsh-sudo-cloud.github.io/Bit-sketch/"><img src="https://img.shields.io/badge/Live_demo-E5484D?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
     </td>
+    <td align="center"><a href="https://darsh-sudo-cloud.github.io/Stack-rewind/"><img src="https://img.shields.io/badge/Live_demo-E5484D?style=for-the-badge&logo=githubpages&logoColor=white" /></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="110"><img src="images/logo-mymalloc.png" width="80" alt="mymalloc logo"></td>
+    <td valign="top" width="360">
+      <h3><a href="https://github.com/Darsh-sudo-cloud/mymalloc">mymalloc</a></h3>
+      A memory allocator with splitting, coalescing, and a stress test.
+    </td>
+    <td valign="top">
+      <img src="https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black" />
+    </td>
+    <td align="center"><a href="https://darsh-sudo-cloud.github.io/mymalloc/"><img src="https://img.shields.io/badge/Live_demo-E5484D?style=for-the-badge&logo=githubpages&logoColor=white" /></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="110"><img src="images/logo-bit-sketch.png" width="80" alt="Bit-sketch logo"></td>
+    <td valign="top" width="360">
+      <h3><a href="https://github.com/Darsh-sudo-cloud/Bit-sketch">Bit-sketch</a></h3>
+      A pixel art editor that shows the bytes behind each drawing and a SHA-256 fingerprint of the canvas.
+    </td>
+    <td valign="top">
+      <img src="https://img.shields.io/badge/JS-F7DF1E?logo=javascript&logoColor=black" />
+    </td>
+    <td align="center"><a href="https://darsh-sudo-cloud.github.io/Bit-sketch/"><img src="https://img.shields.io/badge/Live_demo-E5484D?style=for-the-badge&logo=githubpages&logoColor=white" /></a></td>
   </tr>
 </table>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=60&text=Code+links&fontSize=28&fontColor=ff4d5a&animation=fadeIn&fontAlignY=60" width="100%" alt="Code links" />
-
-<p align="center">
-  Cranberryjoy: <a href="https://github.com/Darsh-sudo-cloud/Cranberryjoy">https://github.com/Darsh-sudo-cloud/Cranberryjoy</a><br>
-  ThermaLens: <a href="https://github.com/Darsh-sudo-cloud/Thermalens">https://github.com/Darsh-sudo-cloud/Thermalens</a><br>
-  Cipher Forge: <a href="https://github.com/Darsh-sudo-cloud/Cipher-forge">https://github.com/Darsh-sudo-cloud/Cipher-forge</a><br>
-  Stack-rewind: <a href="https://github.com/Darsh-sudo-cloud/Stack-rewind">https://github.com/Darsh-sudo-cloud/Stack-rewind</a><br>
-  mymalloc: <a href="https://github.com/Darsh-sudo-cloud/mymalloc">https://github.com/Darsh-sudo-cloud/mymalloc</a><br>
-  Bit-sketch: <a href="https://github.com/Darsh-sudo-cloud/Bit-sketch">https://github.com/Darsh-sudo-cloud/Bit-sketch</a>
-</p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=ff4d5a&height=2&section=header" width="100%" />
 
