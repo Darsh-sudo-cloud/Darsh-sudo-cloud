@@ -172,12 +172,17 @@ so most of my projects rebuild things like memory allocators, virtual machines a
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=60&text=GitHub+at+a+glance&fontSize=28&fontColor=ff4d5a&animation=fadeIn&fontAlignY=60" width="100%" alt="GitHub at a glance" />
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Darsh-sudo-cloud&show_icons=true&theme=radical&hide_border=true" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Darsh-sudo-cloud&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Darsh-sudo-cloud&layout=compact&theme=radical&hide_border=true&langs_count=6" alt="Top languages" />
 </p>
 
 <p align="center">
-  The interesting builds are pinned above. Feel free to explore the code.
+  <img src="https://github-readme-streak-stats.demolab.com/?user=Darsh-sudo-cloud&theme=radical&hide_border=true" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  Stats update automatically from my GitHub activity.<br>
+  Browse the projects above, and feel free to explore the code.
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=ff4d5a&height=2&section=header" width="100%" />
