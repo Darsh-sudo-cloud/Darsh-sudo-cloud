@@ -176,11 +176,7 @@ so most of my projects rebuild things like memory allocators, virtual machines a
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Darsh-sudo-cloud&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Darsh-sudo-cloud&layout=compact&theme=radical&hide_border=true&langs_count=6" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.demolab.com/?user=Darsh-sudo-cloud&theme=radical&hide_border=true" alt="GitHub streak" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Darsh-sudo-cloud&layout=compact&theme=radical&hide_border=true&langs_count=6&title_color=ffffff" alt="Top languages" />
 </p>
 
 <p align="center">
