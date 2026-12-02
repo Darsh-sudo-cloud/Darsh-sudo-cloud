@@ -93,10 +93,24 @@ so most of my projects rebuild things like memory allocators, virtual machines a
     <th>Demo</th>
   </tr>
   <tr>
+    <td align="center" width="110"><img src="images/logo-prismkoi.png" width="80" alt="PrismKoi logo"></td>
+    <td valign="top" width="360">
+      <h3><a href="https://github.com/Darsh-sudo-cloud/PrismKoi">PrismKoi</a></h3>
+      An open-source tool that turns any photo into a color palette, with color names, mood, contrast checks, and code export for 20 formats. Runs fully in the browser.
+    </td>
+    <td valign="top">
+      <img src="https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white" />
+      <img src="https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white" />
+      <img src="https://img.shields.io/badge/JS-F7DF1E?logo=javascript&logoColor=black" />
+      <img src="https://img.shields.io/badge/Three.js-000000?logo=threedotjs&logoColor=white" />
+    </td>
+    <td align="center"><a href="https://darsh-sudo-cloud.github.io/PrismKoi/"><img src="https://img.shields.io/badge/Live_demo-E5484D?style=for-the-badge&logo=githubpages&logoColor=white" /></a></td>
+  </tr>
+  <tr>
     <td align="center" width="110"><img src="images/logo-cranberryjoy.png" width="80" alt="Cranberryjoy logo"></td>
     <td valign="top" width="360">
       <h3><a href="https://github.com/Darsh-sudo-cloud/Cranberryjoy">Cranberryjoy</a></h3>
-      A gradient studio for designing, testing, and exporting colour. Shape linear, radial, and conic gradients, check text contrast, and export CSS, Tailwind, or SVG.
+      A gradient studio for shaping linear, radial, and conic gradients, checking text contrast, and exporting CSS, Tailwind, or SVG.
     </td>
     <td valign="top">
       <img src="https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white" />
@@ -109,7 +123,7 @@ so most of my projects rebuild things like memory allocators, virtual machines a
     <td align="center" width="110"><img src="images/logo-thermalens.png" width="80" alt="ThermaLens logo"></td>
     <td valign="top" width="360">
       <h3><a href="https://github.com/Darsh-sudo-cloud/Thermalens">ThermaLens</a></h3>
-      A temperature sensor dashboard that flags odd readings, predicts when it will get hot, and streams live in the browser.
+      A temperature sensor dashboard that flags odd readings, predicts when a sensor will overheat, and streams live data to the browser.
     </td>
     <td valign="top">
       <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" />
@@ -122,7 +136,7 @@ so most of my projects rebuild things like memory allocators, virtual machines a
     <td align="center" width="110"><img src="images/logo-cipher-forge.png" width="80" alt="Cipher Forge logo"></td>
     <td valign="top" width="360">
       <h3><a href="https://github.com/Darsh-sudo-cloud/Cipher-forge">Cipher Forge</a></h3>
-      A password checker that attacks your passphrase the way a real attacker would, then tells you how it went.
+      A password checker that attacks your passphrase the way a real attacker would, then explains how the attack went.
     </td>
     <td valign="top">
       <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" />
@@ -135,7 +149,7 @@ so most of my projects rebuild things like memory allocators, virtual machines a
     <td align="center" width="110"><img src="images/logo-stack-rewind.png" width="80" alt="Stack-rewind logo"></td>
     <td valign="top" width="360">
       <h3><a href="https://github.com/Darsh-sudo-cloud/Stack-rewind">Stack-rewind</a></h3>
-      A bytecode VM with a time-travel debugger. Step forward and backward through a program's history.
+      A bytecode virtual machine with a time-travel debugger, so you can step forward and backward through a program's history.
     </td>
     <td valign="top">
       <img src="https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black" />
@@ -147,23 +161,12 @@ so most of my projects rebuild things like memory allocators, virtual machines a
     <td align="center" width="110"><img src="images/logo-mymalloc.png" width="80" alt="mymalloc logo"></td>
     <td valign="top" width="360">
       <h3><a href="https://github.com/Darsh-sudo-cloud/mymalloc">mymalloc</a></h3>
-      A memory allocator with splitting, coalescing, and a stress test.
+      A C memory allocator with block splitting, coalescing, and a stress test.
     </td>
     <td valign="top">
       <img src="https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black" />
     </td>
     <td align="center"><a href="https://darsh-sudo-cloud.github.io/mymalloc/"><img src="https://img.shields.io/badge/Live_demo-E5484D?style=for-the-badge&logo=githubpages&logoColor=white" /></a></td>
-  </tr>
-  <tr>
-    <td align="center" width="110"><img src="images/logo-bit-sketch.png" width="80" alt="Bit-sketch logo"></td>
-    <td valign="top" width="360">
-      <h3><a href="https://github.com/Darsh-sudo-cloud/Bit-sketch">Bit-sketch</a></h3>
-      A pixel art editor that shows the bytes behind each drawing and a SHA-256 fingerprint of the canvas.
-    </td>
-    <td valign="top">
-      <img src="https://img.shields.io/badge/JS-F7DF1E?logo=javascript&logoColor=black" />
-    </td>
-    <td align="center"><a href="https://darsh-sudo-cloud.github.io/Bit-sketch/"><img src="https://img.shields.io/badge/Live_demo-E5484D?style=for-the-badge&logo=githubpages&logoColor=white" /></a></td>
   </tr>
 </table>
 
