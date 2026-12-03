@@ -16,7 +16,6 @@
 <p align="center">
 Hi, I'm <b>Darsh Vora</b>, a first-year Computer Engineering student at NMIMS MPSTME, almost finishing my first semester.<br>
 I'm building my foundation in programming and I like learning how software and systems work under the hood,<br>
-so most of my projects rebuild things like memory allocators, virtual machines and password attackers.
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=ff4d5a&height=2&section=header" width="100%" />
