@@ -15,7 +15,8 @@
 
 <p align="center">
 Hi, I'm <b>Darsh Vora</b>, a first-year Computer Engineering student at NMIMS MPSTME, almost finishing my first semester.<br>
-I'm building my foundation in programming and I like learning how software and systems work under the hood,<br>
+I'm building my foundation in programming and I like learning how software and systems work under the hood.<br>
+Lately I've been building small open-source projects to turn what I learn into something people can use and improve.
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=ff4d5a&height=2&section=header" width="100%" />
@@ -25,11 +26,11 @@ I'm building my foundation in programming and I like learning how software and s
 <table align="center">
   <tr>
     <td align="center"><b>Languages</b></td>
-    <td>C, JavaScript, HTML/CSS (learning Python and Java)</td>
+    <td>C, JavaScript, Python, HTML/CSS (learning Java)</td>
   </tr>
   <tr>
     <td align="center"><b>Web</b></td>
-    <td>HTML, CSS, basic JavaScript</td>
+    <td>HTML, CSS, JavaScript, Flask, Web Crypto API</td>
   </tr>
   <tr>
     <td align="center"><b>Design</b></td>
@@ -55,8 +56,11 @@ I'm building my foundation in programming and I like learning how software and s
 
 <p align="center">
   <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
   <img src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
   <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   <img src="https://img.shields.io/badge/FIGMA-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma">
@@ -70,13 +74,14 @@ I'm building my foundation in programming and I like learning how software and s
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=60&text=Learning+next&fontSize=28&fontColor=ff4d5a&animation=fadeIn&fontAlignY=60" width="100%" alt="Learning next" />
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-practicing-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-deepening-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Java-learning-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cybersecurity-exploring-E5484D?style=for-the-badge&logo=hackthebox&logoColor=white" />
   <img src="https://img.shields.io/badge/Linux-learning-181717?style=for-the-badge&logo=linux&logoColor=white" />
 </p>
 
 <p align="center">
-  JavaScript: going deeper into the DOM, async code, and modules<br>
+  Java: object-oriented design and building larger programs<br>
+  Cybersecurity: how encryption, authentication, and common attacks actually work<br>
   Linux: the command line, file permissions, and basic shell scripting
 </p>
 
@@ -90,6 +95,20 @@ I'm building my foundation in programming and I like learning how software and s
     <th>Project</th>
     <th>Built with</th>
     <th>Demo</th>
+  </tr>
+  <tr>
+    <td align="center" width="110"><img src="images/logo-langlow.png" width="80" alt="LANglow logo"></td>
+    <td valign="top" width="360">
+      <h3><a href="https://github.com/Darsh-sudo-cloud/Langlow">LANglow</a></h3>
+      Encrypted file sharing over your local Wi-Fi. The sender runs a Python server, and receivers download in any browser with a PIN, using AES-256-GCM and PBKDF2 encryption.
+    </td>
+    <td valign="top">
+      <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white" />
+      <img src="https://img.shields.io/badge/JS-F7DF1E?logo=javascript&logoColor=black" />
+      <img src="https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white" />
+    </td>
+    <td align="center"><a href="https://github.com/Darsh-sudo-cloud/Langlow#quick-start"><img src="https://img.shields.io/badge/Setup_guide-E5484D?style=for-the-badge&logo=github&logoColor=white" /></a></td>
   </tr>
   <tr>
     <td align="center" width="110"><img src="images/logo-prismkoi.png" width="80" alt="PrismKoi logo"></td>
@@ -175,6 +194,7 @@ I'm building my foundation in programming and I like learning how software and s
 
 <p align="center">
   <img src="https://github-readme-stats-gamma-ten-23.vercel.app/api?username=Darsh-sudo-cloud&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true&title_color=ffffff" alt="GitHub stats: stars, commits, PRs, issues, and contributions" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Darsh-sudo-cloud&theme=radical&hide_border=true&background=0D1117&stroke=ff4d5a&ring=ff4d5a&fire=ff4d5a&currStreakLabel=ff4d5a" alt="GitHub contribution streak" />
 </p>
 
 <p align="center">
@@ -182,6 +202,12 @@ I'm building my foundation in programming and I like learning how software and s
 </p>
 
 <p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Darsh-sudo-cloud&theme=radical&no-frame=true&no-bg=true&margin-w=8" alt="GitHub trophies" />
+</p>
+
+<p align="center">
+  <b>Currently building:</b> <a href="https://github.com/Darsh-sudo-cloud/Langlow">LANglow</a>, an encrypted file-sharing tool for your local Wi-Fi<br>
+  <b>Next up:</b> Java and a small cybersecurity project<br><br>
   Stats update automatically from my GitHub activity.<br>
   Browse the projects above, and feel free to explore the code.
 </p>
