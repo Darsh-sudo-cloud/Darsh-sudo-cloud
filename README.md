@@ -26,7 +26,7 @@ Lately I've been building small open-source projects to turn what I learn into s
 <table align="center">
   <tr>
     <td align="center"><b>Languages</b></td>
-    <td>C, JavaScript, Python, HTML/CSS (learning Java)</td>
+    <td>C, JavaScript, Python, HTML/CSS</td>
   </tr>
   <tr>
     <td align="center"><b>Web</b></td>
@@ -74,13 +74,13 @@ Lately I've been building small open-source projects to turn what I learn into s
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=60&text=Learning+next&fontSize=28&fontColor=ff4d5a&animation=fadeIn&fontAlignY=60" width="100%" alt="Learning next" />
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Java-learning-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-learning-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Cybersecurity-exploring-E5484D?style=for-the-badge&logo=hackthebox&logoColor=white" />
   <img src="https://img.shields.io/badge/Linux-learning-181717?style=for-the-badge&logo=linux&logoColor=white" />
 </p>
 
 <p align="center">
-  Java: object-oriented design and building larger programs<br>
+  Python: larger projects, testing, and building tools for real use<br>
   Cybersecurity: how encryption, authentication, and common attacks actually work<br>
   Linux: the command line, file permissions, and basic shell scripting
 </p>
@@ -202,12 +202,6 @@ Lately I've been building small open-source projects to turn what I learn into s
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Darsh-sudo-cloud&theme=radical&no-frame=true&no-bg=true&margin-w=8" alt="GitHub trophies" />
-</p>
-
-<p align="center">
-  <b>Currently building:</b> <a href="https://github.com/Darsh-sudo-cloud/Langlow">LANglow</a>, an encrypted file-sharing tool for your local Wi-Fi<br>
-  <b>Next up:</b> Java and a small cybersecurity project<br><br>
   Stats update automatically from my GitHub activity.<br>
   Browse the projects above, and feel free to explore the code.
 </p>
