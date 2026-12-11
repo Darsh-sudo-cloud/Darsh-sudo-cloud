@@ -100,7 +100,7 @@ Lately I've been building small open-source projects to turn what I learn into s
     <td align="center" width="110"><img src="images/logo-langlow.png" width="80" alt="LANglow logo"></td>
     <td valign="top" width="360">
       <h3><a href="https://github.com/Darsh-sudo-cloud/Langlow">LANglow</a></h3>
-      Encrypted file sharing over your local Wi-Fi. The sender runs a Python server, and receivers download in any browser with a PIN, using AES-256-GCM and PBKDF2 encryption.
+      Its an open source encrypted file sharing, over your local Wi-Fi. The sender runs a Python server, and receivers download in any browser with a PIN, using AES-256-GCM and PBKDF2 encryption.
     </td>
     <td valign="top">
       <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" />
