@@ -33,12 +33,16 @@ Lately I've been building small open-source projects to turn what I learn into s
     <td>HTML, CSS, JavaScript, Flask, Web Crypto API</td>
   </tr>
   <tr>
+    <td align="center"><b>Systems and networking</b></td>
+    <td>TCP sockets, hash tables, memory management, I/O multiplexing with select()</td>
+  </tr>
+  <tr>
     <td align="center"><b>Design</b></td>
     <td>Figma, Framer</td>
   </tr>
   <tr>
     <td align="center"><b>Tools</b></td>
-    <td>Git, GitHub, GitHub Pages, VS Code, Tinkercad, Arduino</td>
+    <td>Git, GitHub, GitHub Pages, VS Code, WSL, Tinkercad, Arduino</td>
   </tr>
   <tr>
     <td align="center"><b>Documentation</b></td>
@@ -97,10 +101,25 @@ Lately I've been building small open-source projects to turn what I learn into s
     <th>Demo</th>
   </tr>
   <tr>
+    <td align="center" width="110"><img src="images/logo-topazkey.png" width="80" alt="Topaz logo"></td>
+    <td valign="top" width="360">
+      <h3><a href="https://github.com/Darsh-sudo-cloud/topazkey">Topaz</a></h3>
+      A tiny Redis-style key-value store built from scratch in C. It handles multiple clients over TCP, saves data to a log file, and has a live web interface with paging and command history. Open source under the MIT license.
+    </td>
+    <td valign="top">
+      <img src="https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black" />
+      <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white" />
+      <img src="https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white" />
+      <img src="https://img.shields.io/badge/JS-F7DF1E?logo=javascript&logoColor=black" />
+    </td>
+    <td align="center"><a href="https://github.com/Darsh-sudo-cloud/topazkey#quick-start"><img src="https://img.shields.io/badge/Setup_guide-E5484D?style=for-the-badge&logo=github&logoColor=white" /></a></td>
+  </tr>
+  <tr>
     <td align="center" width="110"><img src="images/logo-langlow.png" width="80" alt="LANglow logo"></td>
     <td valign="top" width="360">
       <h3><a href="https://github.com/Darsh-sudo-cloud/Langlow">LANglow</a></h3>
-      Its an open source encrypted file sharing, over your local Wi-Fi. The sender runs a Python server, and receivers download in any browser with a PIN, using AES-256-GCM and PBKDF2 encryption.
+      An open-source encrypted file sharing tool over your local Wi-Fi. The sender runs a Python server, and receivers download in any browser with a PIN, using AES-256-GCM and PBKDF2 encryption.
     </td>
     <td valign="top">
       <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" />
@@ -218,11 +237,3 @@ Lately I've been building small open-source projects to turn what I learn into s
 <p align="center">
   Open to feedback on any of these projects, and to working on small builds with people who like the same problems.
 </p>
-
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3500&pause=1500&color=E5484D&center=true&vCenter=true&width=650&lines=Thanks+for+stopping+by;Keep+building;See+you+in+the+next+commit" alt="Typing outro" />
-  </a>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=ff4d5a&height=200&section=footer" width="100%" />
