@@ -101,49 +101,6 @@ Lately I've been building small open-source projects to turn what I learn into s
     <th>Demo</th>
   </tr>
   <tr>
-    <td align="center" width="110"><img src="images/logo-topazkey.png" width="80" alt="Topaz logo"></td>
-    <td valign="top" width="360">
-      <h3><a href="https://github.com/Darsh-sudo-cloud/topazkey">Topaz</a></h3>
-      A tiny Redis-style key-value store built from scratch in C. It handles multiple clients over TCP, saves data to a log file, and has a live web interface with paging and command history. Open source under the MIT license.
-    </td>
-    <td valign="top">
-      <img src="https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black" />
-      <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white" />
-      <img src="https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white" />
-      <img src="https://img.shields.io/badge/JS-F7DF1E?logo=javascript&logoColor=black" />
-    </td>
-    <td align="center"><a href="https://github.com/Darsh-sudo-cloud/topazkey#quick-start"><img src="https://img.shields.io/badge/Setup_guide-E5484D?style=for-the-badge&logo=github&logoColor=white" /></a></td>
-  </tr>
-  <tr>
-    <td align="center" width="110"><img src="images/logo-langlow.png" width="80" alt="LANglow logo"></td>
-    <td valign="top" width="360">
-      <h3><a href="https://github.com/Darsh-sudo-cloud/Langlow">LANglow</a></h3>
-      An open-source encrypted file sharing tool over your local Wi-Fi. The sender runs a Python server, and receivers download in any browser with a PIN, using AES-256-GCM and PBKDF2 encryption.
-    </td>
-    <td valign="top">
-      <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white" />
-      <img src="https://img.shields.io/badge/JS-F7DF1E?logo=javascript&logoColor=black" />
-      <img src="https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white" />
-    </td>
-    <td align="center"><a href="https://github.com/Darsh-sudo-cloud/Langlow#quick-start"><img src="https://img.shields.io/badge/Setup_guide-E5484D?style=for-the-badge&logo=github&logoColor=white" /></a></td>
-  </tr>
-  <tr>
-    <td align="center" width="110"><img src="images/logo-prismkoi.png" width="80" alt="PrismKoi logo"></td>
-    <td valign="top" width="360">
-      <h3><a href="https://github.com/Darsh-sudo-cloud/PrismKoi">PrismKoi</a></h3>
-      An open-source tool that turns any photo into a color palette, with color names, mood, contrast checks, and code export for 20 formats. Runs fully in the browser.
-    </td>
-    <td valign="top">
-      <img src="https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white" />
-      <img src="https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white" />
-      <img src="https://img.shields.io/badge/JS-F7DF1E?logo=javascript&logoColor=black" />
-      <img src="https://img.shields.io/badge/Three.js-000000?logo=threedotjs&logoColor=white" />
-    </td>
-    <td align="center"><a href="https://darsh-sudo-cloud.github.io/PrismKoi/"><img src="https://img.shields.io/badge/Live_demo-E5484D?style=for-the-badge&logo=githubpages&logoColor=white" /></a></td>
-  </tr>
-  <tr>
     <td align="center" width="110"><img src="images/logo-cranberryjoy.png" width="80" alt="Cranberryjoy logo"></td>
     <td valign="top" width="360">
       <h3><a href="https://github.com/Darsh-sudo-cloud/Cranberryjoy">Cranberryjoy</a></h3>
@@ -204,6 +161,62 @@ Lately I've been building small open-source projects to turn what I learn into s
       <img src="https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black" />
     </td>
     <td align="center"><a href="https://darsh-sudo-cloud.github.io/mymalloc/"><img src="https://img.shields.io/badge/Live_demo-E5484D?style=for-the-badge&logo=githubpages&logoColor=white" /></a></td>
+  </tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=ff4d5a&height=2&section=header" width="100%" />
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=60&text=Open+source+projects&fontSize=28&fontColor=ff4d5a&animation=fadeIn&fontAlignY=60" width="100%" alt="Open source projects" />
+
+<table align="center">
+  <tr>
+    <th>Logo</th>
+    <th>Project</th>
+    <th>Built with</th>
+    <th>Demo</th>
+  </tr>
+  <tr>
+    <td align="center" width="110"><img src="images/logo-topazkey.png" width="80" alt="Topaz logo"></td>
+    <td valign="top" width="360">
+      <h3><a href="https://github.com/Darsh-sudo-cloud/topazkey">Topaz</a></h3>
+      A tiny Redis-style key-value store built from scratch in C. It handles multiple clients over TCP, saves data to a log file, and has a live web interface with paging and command history. Open source under the MIT license.
+    </td>
+    <td valign="top">
+      <img src="https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black" />
+      <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white" />
+      <img src="https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white" />
+      <img src="https://img.shields.io/badge/JS-F7DF1E?logo=javascript&logoColor=black" />
+    </td>
+    <td align="center"><a href="https://github.com/Darsh-sudo-cloud/topazkey#quick-start"><img src="https://img.shields.io/badge/Setup_guide-E5484D?style=for-the-badge&logo=github&logoColor=white" /></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="110"><img src="images/logo-langlow.png" width="80" alt="LANglow logo"></td>
+    <td valign="top" width="360">
+      <h3><a href="https://github.com/Darsh-sudo-cloud/Langlow">LANglow</a></h3>
+      An open-source encrypted file sharing tool over your local Wi-Fi. The sender runs a Python server, and receivers download in any browser with a PIN, using AES-256-GCM and PBKDF2 encryption.
+    </td>
+    <td valign="top">
+      <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white" />
+      <img src="https://img.shields.io/badge/JS-F7DF1E?logo=javascript&logoColor=black" />
+      <img src="https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white" />
+    </td>
+    <td align="center"><a href="https://github.com/Darsh-sudo-cloud/Langlow#quick-start"><img src="https://img.shields.io/badge/Setup_guide-E5484D?style=for-the-badge&logo=github&logoColor=white" /></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="110"><img src="images/logo-prismkoi.png" width="80" alt="PrismKoi logo"></td>
+    <td valign="top" width="360">
+      <h3><a href="https://github.com/Darsh-sudo-cloud/PrismKoi">PrismKoi</a></h3>
+      An open-source tool that turns any photo into a color palette, with color names, mood, contrast checks, and code export for 20 formats. Runs fully in the browser.
+    </td>
+    <td valign="top">
+      <img src="https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white" />
+      <img src="https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white" />
+      <img src="https://img.shields.io/badge/JS-F7DF1E?logo=javascript&logoColor=black" />
+      <img src="https://img.shields.io/badge/Three.js-000000?logo=threedotjs&logoColor=white" />
+    </td>
+    <td align="center"><a href="https://darsh-sudo-cloud.github.io/PrismKoi/"><img src="https://img.shields.io/badge/Live_demo-E5484D?style=for-the-badge&logo=githubpages&logoColor=white" /></a></td>
   </tr>
 </table>
 
