@@ -26,7 +26,7 @@ Lately I've been building small open-source projects to turn what I learn into s
 <table align="center">
   <tr>
     <td align="center"><b>Languages</b></td>
-    <td>C, JavaScript, Python, HTML/CSS</td>
+    <td>C, JavaScript, TypeScript, Python, HTML/CSS</td>
   </tr>
   <tr>
     <td align="center"><b>Web</b></td>
@@ -65,6 +65,7 @@ Lately I've been building small open-source projects to turn what I learn into s
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
   <img src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
   <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   <img src="https://img.shields.io/badge/FIGMA-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma">
@@ -73,20 +74,6 @@ Lately I've been building small open-source projects to turn what I learn into s
   <img src="https://img.shields.io/badge/TINKERCAD-1B6FD0?style=for-the-badge&logo=autodesk&logoColor=white" alt="Tinkercad">
   <img src="https://img.shields.io/badge/ARDUINO-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino">
   <img src="https://img.shields.io/badge/MARKDOWN-000000?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown">
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=60&text=Learning+next&fontSize=28&fontColor=ff4d5a&animation=fadeIn&fontAlignY=60" width="100%" alt="Learning next" />
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-learning-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cybersecurity-exploring-E5484D?style=for-the-badge&logo=hackthebox&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-learning-181717?style=for-the-badge&logo=linux&logoColor=white" />
-</p>
-
-<p align="center">
-  Python: larger projects, testing, and building tools for real use<br>
-  Cybersecurity: how encryption, authentication, and common attacks actually work<br>
-  Linux: the command line, file permissions, and basic shell scripting
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=ff4d5a&height=2&section=header" width="100%" />
