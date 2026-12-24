@@ -86,12 +86,6 @@ Lately I've been building small open-source projects to turn what I learn into s
   <img src="https://img.shields.io/badge/Linux-learning-181717?style=for-the-badge&logo=linux&logoColor=white" />
 </p>
 
-<p align="center">
-  Python: larger projects, testing, and building tools for real use<br>
-  Cybersecurity: how encryption, authentication, and common attacks actually work<br>
-  Linux: the command line, file permissions, and basic shell scripting
-</p>
-
 <img src="https://capsule-render.vercel.app/api?type=rect&color=ff4d5a&height=2&section=header" width="100%" />
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=60&text=My+Projects&fontSize=28&fontColor=ff4d5a&animation=fadeIn&fontAlignY=60" width="100%" alt="Few of my Projects" />
