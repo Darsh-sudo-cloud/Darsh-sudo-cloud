@@ -30,7 +30,7 @@ Lately I've been building small open-source projects to turn what I learn into s
   </tr>
   <tr>
     <td align="center"><b>Web</b></td>
-    <td>HTML, CSS, JavaScript, Flask, Web Crypto API</td>
+    <td>HTML, CSS, JavaScript, TypeScript, React, Tailwind CSS, Flask, Web Crypto API</td>
   </tr>
   <tr>
     <td align="center"><b>Systems and networking</b></td>
@@ -67,6 +67,7 @@ Lately I've been building small open-source projects to turn what I learn into s
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
   <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React">
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
   <img src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
   <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   <img src="https://img.shields.io/badge/FIGMA-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma">
@@ -77,9 +78,23 @@ Lately I've been building small open-source projects to turn what I learn into s
   <img src="https://img.shields.io/badge/MARKDOWN-000000?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown">
 </p>
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=60&text=Learning+next&fontSize=28&fontColor=ff4d5a&animation=fadeIn&fontAlignY=60" width="100%" alt="Learning next" />
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-learning-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cybersecurity-exploring-E5484D?style=for-the-badge&logo=hackthebox&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-learning-181717?style=for-the-badge&logo=linux&logoColor=white" />
+</p>
+
+<p align="center">
+  Python: larger projects, testing, and building tools for real use<br>
+  Cybersecurity: how encryption, authentication, and common attacks actually work<br>
+  Linux: the command line, file permissions, and basic shell scripting
+</p>
+
 <img src="https://capsule-render.vercel.app/api?type=rect&color=ff4d5a&height=2&section=header" width="100%" />
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=60&text=My+Projects&fontSize=28&fontColor=ff4d5a&animation=fadeIn&fontAlignY=60" width="100%" alt="My Projects" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=60&text=My+Projects&fontSize=28&fontColor=ff4d5a&animation=fadeIn&fontAlignY=60" width="100%" alt="Few of my Projects" />
 
 <table align="center">
   <tr>
@@ -100,19 +115,6 @@ Lately I've been building small open-source projects to turn what I learn into s
       <img src="https://img.shields.io/badge/JS-F7DF1E?logo=javascript&logoColor=black" />
     </td>
     <td align="center"><a href="https://darsh-sudo-cloud.github.io/Cranberryjoy/"><img src="https://img.shields.io/badge/Live_demo-E5484D?style=for-the-badge&logo=githubpages&logoColor=white" /></a></td>
-  </tr>
-  <tr>
-    <td align="center" width="110"><img src="images/logo-thermalens.png" width="80" alt="ThermaLens logo"></td>
-    <td valign="top" width="360">
-      <h3><a href="https://github.com/Darsh-sudo-cloud/Thermalens">ThermaLens</a></h3>
-      A temperature sensor dashboard that flags odd readings, predicts when a sensor will overheat, and streams live data to the browser.
-    </td>
-    <td valign="top">
-      <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/JS-F7DF1E?logo=javascript&logoColor=black" />
-      <img src="https://img.shields.io/badge/Arduino-00979D?logo=arduino&logoColor=white" />
-    </td>
-    <td align="center"><a href="https://darsh-sudo-cloud.github.io/Thermalens/"><img src="https://img.shields.io/badge/Live_demo-E5484D?style=for-the-badge&logo=githubpages&logoColor=white" /></a></td>
   </tr>
   <tr>
     <td align="center" width="110"><img src="images/logo-cipher-forge.png" width="80" alt="Cipher Forge logo"></td>
@@ -206,6 +208,20 @@ Lately I've been building small open-source projects to turn what I learn into s
     </td>
     <td align="center"><a href="https://darsh-sudo-cloud.github.io/PrismKoi/"><img src="https://img.shields.io/badge/Live_demo-E5484D?style=for-the-badge&logo=githubpages&logoColor=white" /></a></td>
   </tr>
+  <tr>
+    <td align="center" width="110"><img src="images/logo-tokenestimator.png" width="80" alt="Token Estimator logo"></td>
+    <td valign="top" width="360">
+      <h3><a href="https://github.com/Darsh-sudo-cloud/token-estimator">Token Estimator</a></h3>
+      A small web app that estimates how many AI tokens a piece of text uses and how much of a context window it fills. Built with React, TypeScript, and Tailwind CSS, and runs entirely in the browser.
+    </td>
+    <td valign="top">
+      <img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" />
+      <img src="https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white" />
+      <img src="https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white" />
+    </td>
+    <td align="center"><a href="https://github.com/Darsh-sudo-cloud/token-estimator#getting-started"><img src="https://img.shields.io/badge/Setup_guide-E5484D?style=for-the-badge&logo=github&logoColor=white" /></a></td>
+  </tr>
 </table>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=ff4d5a&height=2&section=header" width="100%" />
@@ -214,8 +230,7 @@ Lately I've been building small open-source projects to turn what I learn into s
 
 <p align="center">
   <img src="https://github-readme-stats-gamma-ten-23.vercel.app/api?username=Darsh-sudo-cloud&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true&title_color=ffffff" alt="GitHub stats: stars, commits, PRs, issues, and contributions" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Darsh-sudo-cloud&theme=radical&hide_border=true&background=0D1117&stroke=ff4d5a&ring=ff4d5a&fire=ff4d5a&currStreakLabel=ff4d5a" alt="GitHub contribution streak" />
-</p>
+ </p>
 
 <p align="center">
   <img src="https://github-readme-stats-gamma-ten-23.vercel.app/api/top-langs/?username=Darsh-sudo-cloud&layout=compact&theme=radical&hide_border=true&langs_count=8&title_color=ffffff&v=2" alt="Top languages with percentages" />
@@ -238,3 +253,5 @@ Lately I've been building small open-source projects to turn what I learn into s
 <p align="center">
   Open to feedback on any of these projects, and to working on small builds with people who like the same problems.
 </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=ff4d5a&height=200&section=footer" width="100%" />
