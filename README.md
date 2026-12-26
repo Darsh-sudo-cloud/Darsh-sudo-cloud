@@ -228,7 +228,7 @@ Lately I've been building small projects to turn what I learn into something peo
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats-gamma-ten-23.vercel.app/api/top-langs/?username=Darsh-sudo-cloud&layout=compact&theme=radical&hide_border=true&langs_count=8&title_color=ffffff&v=2" alt="Top languages with percentages" />
+<img src="https://github-readme-stats-gamma-ten-23.vercel.app/api/top-langs/?username=Darsh-sudo-cloud&layout=compact&theme=radical&hide_border=true&langs_count=8&title_color=ffffff&v=3" alt="Top languages with percentages" />
 </p>
 
 <p align="center">
