@@ -1,3 +1,4 @@
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=ff4d5a&height=200&section=header" width="100%" />
 
 <p align="center">
@@ -16,7 +17,7 @@
 <p align="center">
 Hi, I'm <b>Darsh Vora</b>, a first-year Computer Engineering student at NMIMS MPSTME, almost finishing my first semester.<br>
 I'm building my foundation in programming and I like learning how software and systems work under the hood.<br>
-Lately I've been building small open-source projects to turn what I learn into something people can use and improve.
+Lately I've been building small projects to turn what I learn into something people can use and improve.
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=ff4d5a&height=2&section=header" width="100%" />
@@ -26,11 +27,15 @@ Lately I've been building small open-source projects to turn what I learn into s
 <table align="center">
   <tr>
     <td align="center"><b>Languages</b></td>
-    <td>C, JavaScript, TypeScript, Python, HTML/CSS</td>
+    <td>C, JavaScript, TypeScript, Python, SQL, HTML/CSS</td>
   </tr>
   <tr>
     <td align="center"><b>Web</b></td>
     <td>HTML, CSS, JavaScript, TypeScript, React, Tailwind CSS, Flask, Web Crypto API</td>
+  </tr>
+  <tr>
+    <td align="center"><b>Databases</b></td>
+    <td>SQL, SQLite (schema design, queries with JOIN and GROUP BY, prepared statements)</td>
   </tr>
   <tr>
     <td align="center"><b>Systems and networking</b></td>
@@ -68,6 +73,8 @@ Lately I've been building small open-source projects to turn what I learn into s
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
   <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React">
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logoColor=white" alt="SQL">
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
   <img src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
   <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   <img src="https://img.shields.io/badge/FIGMA-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma">
@@ -78,17 +85,9 @@ Lately I've been building small open-source projects to turn what I learn into s
   <img src="https://img.shields.io/badge/MARKDOWN-000000?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown">
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=60&text=Learning+next&fontSize=28&fontColor=ff4d5a&animation=fadeIn&fontAlignY=60" width="100%" alt="Learning next" />
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-learning-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cybersecurity-exploring-E5484D?style=for-the-badge&logo=hackthebox&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-learning-181717?style=for-the-badge&logo=linux&logoColor=white" />
-</p>
-
 <img src="https://capsule-render.vercel.app/api?type=rect&color=ff4d5a&height=2&section=header" width="100%" />
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=60&text=My+Projects&fontSize=28&fontColor=ff4d5a&animation=fadeIn&fontAlignY=60" width="100%" alt="Few of my Projects" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=60&text=My+Projects&fontSize=28&fontColor=ff4d5a&animation=fadeIn&fontAlignY=60" width="100%" alt="Few of my projects" />
 
 <table align="center">
   <tr>
@@ -96,6 +95,19 @@ Lately I've been building small open-source projects to turn what I learn into s
     <th>Project</th>
     <th>Built with</th>
     <th>Demo</th>
+  </tr>
+  <tr>
+    <td align="center" width="110"><img src="images/logo-timemonitor.png" width="80" alt="Time Monitor logo"></td>
+    <td valign="top" width="360">
+      <h3><a href="https://github.com/Darsh-sudo-cloud/timemonitor">Time Monitor</a></h3>
+      A command-line uptime monitor that checks websites on a schedule, stores each result in SQLite, and reports uptime and response times with SQL.
+    </td>
+    <td valign="top">
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" />
+      <img src="https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white" />
+      <img src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white" />
+    </td>
+    <td align="center"><a href="https://github.com/Darsh-sudo-cloud/timemonitor#getting-started"><img src="https://img.shields.io/badge/Setup_guide-E5484D?style=for-the-badge&logo=github&logoColor=white" /></a></td>
   </tr>
   <tr>
     <td align="center" width="110"><img src="images/logo-cranberryjoy.png" width="80" alt="Cranberryjoy logo"></td>
@@ -134,17 +146,6 @@ Lately I've been building small open-source projects to turn what I learn into s
       <img src="https://img.shields.io/badge/JS-F7DF1E?logo=javascript&logoColor=black" />
     </td>
     <td align="center"><a href="https://darsh-sudo-cloud.github.io/Stack-rewind/"><img src="https://img.shields.io/badge/Live_demo-E5484D?style=for-the-badge&logo=githubpages&logoColor=white" /></a></td>
-  </tr>
-  <tr>
-    <td align="center" width="110"><img src="images/logo-mymalloc.png" width="80" alt="mymalloc logo"></td>
-    <td valign="top" width="360">
-      <h3><a href="https://github.com/Darsh-sudo-cloud/mymalloc">mymalloc</a></h3>
-      A C memory allocator with block splitting, coalescing, and a stress test.
-    </td>
-    <td valign="top">
-      <img src="https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black" />
-    </td>
-    <td align="center"><a href="https://darsh-sudo-cloud.github.io/mymalloc/"><img src="https://img.shields.io/badge/Live_demo-E5484D?style=for-the-badge&logo=githubpages&logoColor=white" /></a></td>
   </tr>
 </table>
 
@@ -224,10 +225,10 @@ Lately I've been building small open-source projects to turn what I learn into s
 
 <p align="center">
   <img src="https://github-readme-stats-gamma-ten-23.vercel.app/api?username=Darsh-sudo-cloud&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true&title_color=ffffff" alt="GitHub stats: stars, commits, PRs, issues, and contributions" />
- </p>
+</p>
 
 <p align="center">
-<img src="https://github-readme-stats-gamma-ten-23.vercel.app/api/top-langs/?username=Darsh-sudo-cloud&layout=compact&theme=radical&hide_border=true&langs_count=8&title_color=ffffff&v=2" alt="Top languages with percentages" />
+  <img src="https://github-readme-stats-gamma-ten-23.vercel.app/api/top-langs/?username=Darsh-sudo-cloud&layout=compact&theme=radical&hide_border=true&langs_count=8&title_color=ffffff&v=2" alt="Top languages with percentages" />
 </p>
 
 <p align="center">
