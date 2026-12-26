@@ -244,11 +244,11 @@ Lately I've been building small projects to turn what I learn into something peo
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=60&text=GitHub+at+a+glance&fontSize=28&fontColor=ff4d5a&animation=fadeIn&fontAlignY=60" width="100%" alt="GitHub at a glance" />
 
 <p align="center">
-  <img src="https://github-readme-stats-gamma-ten-23.vercel.app/api?username=Darsh-sudo-cloud&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true&title_color=ffffff" alt="GitHub stats: stars, commits, PRs, issues, and contributions" />
+  <img src="https://github-readme-stats-gamma-ten-23.vercel.app/api?username=Darsh-sudo-cloud&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true&title_color=ffffff&hide=prs,issues,contribs&hide_rank=true&v=4" alt="GitHub stats: stars and commits" />
 </p>
 
 <p align="center">
-<img src="https://github-readme-stats-gamma-ten-23.vercel.app/api/top-langs/?username=Darsh-sudo-cloud&layout=compact&theme=radical&hide_border=true&langs_count=8&title_color=ffffff&v=3" alt="Top languages with percentages" />
+  <img src="https://github-readme-stats-gamma-ten-23.vercel.app/api/top-langs/?username=Darsh-sudo-cloud&layout=compact&theme=radical&hide_border=true&langs_count=8&hide=makefile&title_color=ffffff&v=4" alt="Top languages with percentages" />
 </p>
 
 <p align="center">
