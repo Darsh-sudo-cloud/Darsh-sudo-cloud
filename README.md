@@ -1,4 +1,3 @@
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=ff4d5a&height=200&section=header" width="100%" />
 
 <p align="center">
@@ -30,12 +29,24 @@ Lately I've been building small projects to turn what I learn into something peo
     <td>C, JavaScript, TypeScript, Python, SQL, HTML/CSS</td>
   </tr>
   <tr>
-    <td align="center"><b>Web</b></td>
-    <td>HTML, CSS, JavaScript, TypeScript, React, Tailwind CSS, Flask, Web Crypto API</td>
+    <td align="center"><b>Frontend</b></td>
+    <td>React, Tailwind CSS, Vite, Web Crypto API</td>
+  </tr>
+  <tr>
+    <td align="center"><b>Backend</b></td>
+    <td>Node.js, Express, Flask, REST APIs, streaming responses</td>
+  </tr>
+  <tr>
+    <td align="center"><b>AI</b></td>
+    <td>Ollama, local language models, tool calling, rule-based guardrails</td>
+  </tr>
+  <tr>
+    <td align="center"><b>Security</b></td>
+    <td>Phishing checks, SPF/DKIM/DMARC results, prompt injection defence, AES-256-GCM, PBKDF2</td>
   </tr>
   <tr>
     <td align="center"><b>Databases</b></td>
-    <td>SQL, SQLite (schema design, queries with JOIN and GROUP BY, prepared statements)</td>
+    <td>SQLite (schema design, JOIN and GROUP BY queries, prepared statements)</td>
   </tr>
   <tr>
     <td align="center"><b>Systems and networking</b></td>
@@ -47,7 +58,7 @@ Lately I've been building small projects to turn what I learn into something peo
   </tr>
   <tr>
     <td align="center"><b>Tools</b></td>
-    <td>Git, GitHub, GitHub Pages, VS Code, WSL, Tinkercad, Arduino</td>
+    <td>Git, GitHub, GitHub Pages, VS Code, PowerShell, WSL, Tinkercad, Arduino</td>
   </tr>
   <tr>
     <td align="center"><b>Documentation</b></td>
@@ -55,7 +66,7 @@ Lately I've been building small projects to turn what I learn into something peo
   </tr>
   <tr>
     <td align="center"><b>Currently exploring</b></td>
-    <td>Cybersecurity fundamentals</td>
+    <td>Cybersecurity fundamentals, AI agents</td>
   </tr>
 </table>
 
@@ -83,6 +94,11 @@ Lately I've been building small projects to turn what I learn into something peo
   <img src="https://img.shields.io/badge/TINKERCAD-1B6FD0?style=for-the-badge&logo=autodesk&logoColor=white" alt="Tinkercad">
   <img src="https://img.shields.io/badge/ARDUINO-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino">
   <img src="https://img.shields.io/badge/MARKDOWN-000000?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown">
+  <img src="https://img.shields.io/badge/NODE.JS-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/EXPRESS-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express">
+  <img src="https://img.shields.io/badge/OLLAMA-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama">
+  <img src="https://img.shields.io/badge/AI_AGENTS-6D28D9?style=for-the-badge&logoColor=white" alt="AI agents">
+  <img src="https://img.shields.io/badge/EMAIL_SECURITY-B91C1C?style=for-the-badge&logoColor=white" alt="Email security">
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=ff4d5a&height=2&section=header" width="100%" />
@@ -95,6 +111,22 @@ Lately I've been building small projects to turn what I learn into something peo
     <th>Project</th>
     <th>Built with</th>
     <th>Demo</th>
+  </tr>
+  <tr>
+    <td align="center" width="110"><img src="images/logo-mailguard.svg" width="80" alt="Mailguard logo"></td>
+    <td valign="top" width="360">
+      <h3><a href="https://github.com/Darsh-sudo-cloud/mailguard">Mailguard</a></h3>
+      A local AI agent that investigates suspicious emails with tool calling, explains its verdict, highlights the evidence, and drafts a response.
+    </td>
+    <td valign="top">
+      <img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" />
+      <img src="https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white" />
+      <img src="https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white" />
+      <img src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white" />
+      <img src="https://img.shields.io/badge/Ollama-000000?logo=ollama&logoColor=white" />
+    </td>
+    <td align="center"><a href="https://github.com/Darsh-sudo-cloud/mailguard#getting-started"><img src="https://img.shields.io/badge/Setup_guide-E5484D?style=for-the-badge&logo=github&logoColor=white" /></a></td>
   </tr>
   <tr>
     <td align="center" width="110"><img src="images/logo-timemonitor.png" width="80" alt="Time Monitor logo"></td>
@@ -134,18 +166,6 @@ Lately I've been building small projects to turn what I learn into something peo
       <img src="https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black" />
     </td>
     <td align="center"><a href="https://darsh-sudo-cloud.github.io/Cipher-forge/"><img src="https://img.shields.io/badge/Live_demo-E5484D?style=for-the-badge&logo=githubpages&logoColor=white" /></a></td>
-  </tr>
-  <tr>
-    <td align="center" width="110"><img src="images/logo-stack-rewind.png" width="80" alt="Stack-rewind logo"></td>
-    <td valign="top" width="360">
-      <h3><a href="https://github.com/Darsh-sudo-cloud/Stack-rewind">Stack-rewind</a></h3>
-      A bytecode virtual machine with a time-travel debugger, so you can step forward and backward through a program's history.
-    </td>
-    <td valign="top">
-      <img src="https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black" />
-      <img src="https://img.shields.io/badge/JS-F7DF1E?logo=javascript&logoColor=black" />
-    </td>
-    <td align="center"><a href="https://darsh-sudo-cloud.github.io/Stack-rewind/"><img src="https://img.shields.io/badge/Live_demo-E5484D?style=for-the-badge&logo=githubpages&logoColor=white" /></a></td>
   </tr>
 </table>
 
