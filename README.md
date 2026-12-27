@@ -265,7 +265,7 @@ Lately I've been building small projects to turn what I learn into something peo
 
 <p align="center">
   <a href="mailto:darshvora35@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-E5484D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-    <a href="https://github.com/Darsh-sudo-cloud"><img src="https://img.shields.io/static/v1?label=GitHub&message=Follow+me&color=E5484D&labelColor=181717&style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+   <a href="https://github.com/Darsh-sudo-cloud"><img src="images/badge-github.svg" height="28" alt="GitHub: Follow me"></a>  
 </p>
 
 <p align="center">
