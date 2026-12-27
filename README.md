@@ -30,7 +30,7 @@ Lately I've been building small projects to turn what I learn into something peo
   </tr>
   <tr>
     <td align="center"><b>Frontend</b></td>
-    <td>React, Tailwind CSS, Vite, Web Crypto API</td>
+    <td>React, Tailwind CSS, Vite, CSS animations, SVG textures, Web Crypto API</td>
   </tr>
   <tr>
     <td align="center"><b>Backend</b></td>
@@ -38,7 +38,7 @@ Lately I've been building small projects to turn what I learn into something peo
   </tr>
   <tr>
     <td align="center"><b>AI</b></td>
-    <td>Ollama, local language models, tool calling, rule-based guardrails</td>
+    <td>Ollama, local language models, tool calling, structured output, rule-based guardrails</td>
   </tr>
   <tr>
     <td align="center"><b>Security</b></td>
@@ -129,17 +129,20 @@ Lately I've been building small projects to turn what I learn into something peo
     <td align="center"><a href="https://github.com/Darsh-sudo-cloud/mailguard#getting-started"><img src="https://img.shields.io/badge/Setup_guide-E5484D?style=for-the-badge&logo=github&logoColor=white" /></a></td>
   </tr>
   <tr>
-    <td align="center" width="110"><img src="images/logo-timemonitor.png" width="80" alt="Time Monitor logo"></td>
+    <td align="center" width="110"><img src="images/logo-vault-thief.svg" width="80" alt="Vault Thief logo"></td>
     <td valign="top" width="360">
-      <h3><a href="https://github.com/Darsh-sudo-cloud/timemonitor">Time Monitor</a></h3>
-      A command-line uptime monitor that checks websites on a schedule, stores each result in SQLite, and reports uptime and response times with SQL.
+      <h3><a href="https://github.com/Darsh-sudo-cloud/vault-thief">Vault Thief</a></h3>
+      A game where you try to talk a secret word out of a local AI guard across five levels of defences, with a leaderboard for successful heists.
     </td>
     <td valign="top">
+      <img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black" />
       <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" />
+      <img src="https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white" />
       <img src="https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white" />
       <img src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white" />
+      <img src="https://img.shields.io/badge/Ollama-000000?logo=ollama&logoColor=white" />
     </td>
-    <td align="center"><a href="https://github.com/Darsh-sudo-cloud/timemonitor#getting-started"><img src="https://img.shields.io/badge/Setup_guide-E5484D?style=for-the-badge&logo=github&logoColor=white" /></a></td>
+    <td align="center"><a href="https://github.com/Darsh-sudo-cloud/vault-thief#getting-started"><img src="https://img.shields.io/badge/Setup_guide-E5484D?style=for-the-badge&logo=github&logoColor=white" /></a></td>
   </tr>
   <tr>
     <td align="center" width="110"><img src="images/logo-cranberryjoy.png" width="80" alt="Cranberryjoy logo"></td>
@@ -244,11 +247,11 @@ Lately I've been building small projects to turn what I learn into something peo
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=60&text=GitHub+at+a+glance&fontSize=28&fontColor=ff4d5a&animation=fadeIn&fontAlignY=60" width="100%" alt="GitHub at a glance" />
 
 <p align="center">
-  <img src="https://github-readme-stats-gamma-ten-23.vercel.app/api?username=Darsh-sudo-cloud&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true&title_color=ffffff&hide=prs,issues,contribs&hide_rank=true&v=4" alt="GitHub stats: stars and commits" />
+  <img src="https://github-readme-stats-gamma-ten-23.vercel.app/api?username=Darsh-sudo-cloud&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true&title_color=ffffff&hide=prs,issues,contribs&hide_rank=true&v=5" alt="GitHub stats: stars and commits" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats-gamma-ten-23.vercel.app/api/top-langs/?username=Darsh-sudo-cloud&layout=compact&theme=radical&hide_border=true&langs_count=8&hide=makefile&title_color=ffffff&v=4" alt="Top languages with percentages" />
+  <img src="https://github-readme-stats-gamma-ten-23.vercel.app/api/top-langs/?username=Darsh-sudo-cloud&layout=compact&theme=radical&hide_border=true&langs_count=8&hide=makefile&title_color=ffffff&v=5" alt="Top languages with percentages" />
 </p>
 
 <p align="center">
